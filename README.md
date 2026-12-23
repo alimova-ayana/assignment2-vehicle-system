@@ -2,7 +2,7 @@
 
 ## A. Project overview
 
-I created the program in Java using object-oriented programming. The program stores data on different modes of transport and their drivers. It can start and stop engines. It also provides information about each object. In development, I used abstraction, inheritance, composition and aggregation. I also used cycles and null validation. 
+I created the program in Java using object-oriented programming. The program stores data on different modes of transport and their drivers. It can start and stop engines. It also provides information about each object. In development, I used abstraction, inheritance, composition and aggregation.
 
 ## B. Description of classes
 
