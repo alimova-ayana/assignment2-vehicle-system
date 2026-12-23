@@ -32,4 +32,5 @@ For access modifiers, protected gives access to subclasses. The private modifier
 
 ## E. Reflection
 
-Inheritance made the design much easier. Common fields and information output did not have to be repeated in each class. Overriding methods helped customize the behavior of each transport. In the mass cycle, the car, motorcycle and truck work differently. There were difficulties with separating protected, private, and ordinary access. You had to follow the logic and check for null.
+Inheritance made the structure much simpler. I did not repeat shared fields and basic output in every class. Constructor chaining with super kept setup consistent. Method overriding helped customize behavior.
+Access modifiers brought some challenges. It was hard to remember which file can see what. I had to check getters, setters, and empty values.
